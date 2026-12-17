@@ -3,8 +3,8 @@
   "sources": {
     "market": {
       "status": "ok",
-      "checkedAt": "2026-12-17T03:09:46+00:00",
-      "lastSuccess": "2026-12-17T03:09:47+00:00",
+      "checkedAt": "2026-12-17T03:11:10+00:00",
+      "lastSuccess": "2026-12-17T03:11:11+00:00",
       "data": {
         "league": "Conquerors of Wraeclast",
         "leagueName": "Conquerors of Wraeclast",
@@ -280,8 +280,8 @@
     },
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-17T03:09:46+00:00",
-      "lastSuccess": "2026-12-17T03:09:47+00:00",
+      "checkedAt": "2026-12-17T03:11:10+00:00",
+      "lastSuccess": "2026-12-17T03:11:11+00:00",
       "data": {
         "rows": [
           {
@@ -409,8 +409,8 @@
     },
     "pob": {
       "status": "ok",
-      "checkedAt": "2026-12-17T03:09:46+00:00",
-      "lastSuccess": "2026-12-17T03:09:47+00:00",
+      "checkedAt": "2026-12-17T03:11:10+00:00",
+      "lastSuccess": "2026-12-17T03:11:12+00:00",
       "data": {
         "tag": "v0.26.0",
         "date": "2026-12-14T08:13:52Z",
@@ -425,7 +425,7 @@
     ],
     "samples": [
       {
-        "at": "2026-12-17T03:09:46+00:00",
+        "at": "2026-12-17T03:11:10+00:00",
         "values": {
           "alch": 0.003972,
           "exalted": 0.004429,
@@ -484,5 +484,5 @@
       }
     ]
   },
-  "checkedAt": "2026-12-17T03:09:46+00:00"
+  "checkedAt": "2026-12-17T03:11:10+00:00"
 }
