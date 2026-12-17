@@ -1,0 +1,747 @@
+{
+  "checked": "2026-12-17",
+  "versionEra": "1.0",
+  "status": "manual snapshot",
+  "records": [
+    {
+      "group": "昇華",
+      "zh": "銳眼",
+      "en": "Deadeye",
+      "desc": "投射物、狂怒球與印記專精；適合研究遠程擊中型配置。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "追獵者",
+      "en": "Pathfinder",
+      "desc": "中毒、藥劑和移動防禦機制；適合研究持續傷害及靈藥配置。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "無限彈藥",
+      "en": "Endless Munitions",
+      "desc": "多發射一枚投射物；不等於單體必定多命中一次。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "投射物近接專精",
+      "en": "Point Blank / Far Shot",
+      "desc": "可研究近距或遠距的擊中傷害加成；目前資料為 3.5–7 公尺區間，最高 20% 更多。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "集風",
+      "en": "Gathering Winds",
+      "desc": "施放技能取得流順之風。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "幻影銳眼",
+      "en": "Mirage Deadeye",
+      "desc": "解鎖同名技能。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "貪慾",
+      "en": "Avidity",
+      "desc": "取得狂怒球時有一半機率再獲得一顆。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "驚險追逐",
+      "en": "Thrilling Chase",
+      "desc": "消耗狂怒球取得的技能增益有一半機率翻倍。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "預告射擊",
+      "en": "Called Shots",
+      "desc": "提供同名技能，詳細觸發條件見原始資料。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "靶心",
+      "en": "Bullseye",
+      "desc": "消耗敵人的印記會給予 10 層暴擊弱點。",
+      "url": "https://poe2db.tw/tw/Deadeye",
+      "tag": "銳眼",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "衝刺突擊",
+      "en": "Running Assault",
+      "desc": "衝刺免於沉重暈眩，移動施技的速度懲罰降低（40% less）。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "無情追獵",
+      "en": "Relentless Pursuit",
+      "desc": "速度不受緩速影響。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "懾人劇毒",
+      "en": "Overwhelming Toxicity",
+      "desc": "中毒同時作用的上限翻倍，但持續時間減半。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "永續實踐",
+      "en": "Sustainable Practices",
+      "desc": "60% 閃避值亦計入元素傷害減免機制；不是直接 60% 元素減傷。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "耐久靈藥",
+      "en": "Enduring Elixirs",
+      "desc": "滿未保留生命時生命藥劑仍持續，並可同時生效。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "釀造靈藥",
+      "en": "Brew Concoction",
+      "desc": "提供多種混合物技能，依配置選用。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "道路探求者",
+      "en": "Path Seeker",
+      "desc": "目前資料顯示可選其他職業起點並取得 4 個天賦點，實際連線請以遊戲確認。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "昇華",
+      "zh": "旅者的智慧",
+      "en": "Traveller’s Wisdom",
+      "desc": "將能力值天賦改作傷害、防禦或消耗效用用途。",
+      "url": "https://poe2db.tw/tw/Pathfinder",
+      "tag": "追獵者",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "閃電箭矢",
+      "en": "Lightning Arrow",
+      "desc": "清圖連鎖；搭配雷霆之杖研究對群與單體。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 1,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "逃脫之矢",
+      "en": "Escape Shot",
+      "desc": "位移脫離敵人，並研究冰冷控制。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 1,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "毒爆箭矢",
+      "en": "Poisonburst Arrow",
+      "desc": "範圍毒傷，適合作為中毒配置起步。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 1,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "雷霆之杖",
+      "en": "Lightning Rod",
+      "desc": "留下可與閃電連鎖互動的箭矢。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 1,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "藤蔓箭矢",
+      "en": "Vine Arrow",
+      "desc": "區域控場，研究植物與毒素互動。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 3,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "凍結齊射",
+      "en": "Freezing Salvo",
+      "desc": "冰冷爆發與控制。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 3,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "狙擊",
+      "en": "Snipe",
+      "desc": "研究蓄力與單體擊中。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 3,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "風暴呼喚箭矢",
+      "en": "Stormcaller Arrow",
+      "desc": "延遲雷擊與感電。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 3,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "毒素植栽",
+      "en": "Toxic Growth",
+      "desc": "毒囊可受中毒影響，研究爆發節奏。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 5,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "冰霜射擊",
+      "en": "Ice Shot",
+      "desc": "冰冷弓攻擊。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 5,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "電極箭矢",
+      "en": "Electrocuting Arrow",
+      "desc": "研究觸電累積。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 5,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "彈幕",
+      "en": "Barrage",
+      "desc": "研究重複攻擊與狂怒球互動。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 5,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "毒氣箭矢",
+      "en": "Gas Arrow",
+      "desc": "毒霧及引爆互動；引爆與持續中毒分開評估。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 7,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "電流印記",
+      "en": "Voltaic Mark",
+      "desc": "雷電異常相關印記。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 7,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "冰凍印記",
+      "en": "Freezing Mark",
+      "desc": "冰凍相關印記。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 7,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "狙擊者印記",
+      "en": "Sniper’s Mark",
+      "desc": "印記與暴擊、狂怒球配置。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 7,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "冰鏃箭矢",
+      "en": "—（英文待核對）",
+      "desc": "冰冷技能索引，英文與武器需求請從來源複核。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 9,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "爆破箭矢",
+      "en": "Detonating Arrow",
+      "desc": "蓄力爆炸，可研究引爆互動。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "火焰",
+      "tier": 9,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "箭雨",
+      "en": "Rain of Arrows",
+      "desc": "區域落箭，研究單體命中數與範圍。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 9,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "電鍊箭矢",
+      "en": "—（英文待核對）",
+      "desc": "高階雷電技能，英文名稱待逐項確認。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 11,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "龍捲射擊",
+      "en": "Tornado Shot",
+      "desc": "龍捲風與投射物互動，勿假定每個複製物皆擊中同一敵人。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 11,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "電磁齊射",
+      "en": "—（英文待核對）",
+      "desc": "高階雷電技能，英文名稱待複核。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 13,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "螺旋之弦",
+      "en": "—（英文待核對）",
+      "desc": "高階弓技，英文名稱待複核。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 13,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "主動技能",
+      "zh": "毒素領域",
+      "en": "—（英文待核對）",
+      "desc": "高階毒素技能，英文名稱待複核。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 13,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "冰霜之捷",
+      "en": "Herald of Ice",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "冰冷",
+      "tier": 4,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "閃電之捷",
+      "en": "Herald of Thunder",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "雷電",
+      "tier": 4,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "病疫之難",
+      "en": "Plague Bearer",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 4,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "風魔舞者",
+      "en": "Wind Dancer",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "防禦",
+      "tier": 4,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "煉金師恩惠",
+      "en": "Alchemist’s Boon",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "藥劑",
+      "tier": 4,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "瘟疫之捷",
+      "en": "Herald of Plague",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "中毒",
+      "tier": 8,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "幻影投射",
+      "en": "Mirage Archer",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "物理",
+      "tier": 8,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "戰鬥狂怒",
+      "en": "Combat Frenzy",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "通用",
+      "tier": 8,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "恐喙鳥坐騎",
+      "en": "Rhoa Mount",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "通用",
+      "tier": 14,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "精魂技能",
+      "zh": "三相",
+      "en": "Trinity",
+      "desc": "遊俠精魂切割索引；保留量與觸發條件請核對當版技能說明。",
+      "url": "https://poe2db.tw/tw/Ranger",
+      "tag": "元素",
+      "tier": 14,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "輔助技能",
+      "zh": "多重射擊 I",
+      "en": "Multishot I",
+      "desc": "研究投射物數量與傷害代價，確認主技能可輔助。",
+      "url": "https://poe2db.tw/tw/Multishot_I",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "輔助技能",
+      "zh": "疾速攻擊 II",
+      "en": "Rapid Attacks II",
+      "desc": "研究攻擊頻率與魔力消耗。",
+      "url": "https://poe2db.tw/tw/Rapid_Attacks_II",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "輔助技能",
+      "zh": "中毒 II",
+      "en": "Poison II",
+      "desc": "研究中毒配置相容性。",
+      "url": "https://poe2db.tw/tw/Poison_II",
+      "tag": "中毒",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "弓類基底",
+      "en": "Bows",
+      "desc": "依物理 DPS、元素 DPS、攻速與暴擊比較；中毒配置需看可中毒傷害。",
+      "url": "https://poe2db.tw/tw/Bows",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "箭袋基底",
+      "en": "Quivers",
+      "desc": "比較傷害、命中、投射物、暴擊與技能相關詞綴，依基底查詢。",
+      "url": "https://poe2db.tw/tw/Quivers",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "驟雨之弦",
+      "en": "Quill Rain",
+      "desc": "研究高攻速及傷害代價；不要只比較面板攻速。",
+      "url": "https://poe2db.tw/tw/Bows",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "獅眼的戰弓",
+      "en": "Lioneye’s Glare",
+      "desc": "研究命中和弓攻擊效果；確切詞綴見當版資料。",
+      "url": "https://poe2db.tw/tw/Bows",
+      "tag": "物理",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "穿透箭袋",
+      "en": "Penetrating Quiver",
+      "desc": "查基底固有屬性與可生成詞綴。",
+      "url": "https://poe2db.tw/tw/Penetrating_Quiver",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "寬頭箭袋",
+      "en": "Broadhead Quiver",
+      "desc": "查基底與冰冷配置互動。",
+      "url": "https://poe2db.tw/tw/Broadhead_Quiver",
+      "tag": "冰冷",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "裝備",
+      "zh": "聖禮箭袋",
+      "en": "Sacral Quiver",
+      "desc": "查基底及藥劑相關傳奇。",
+      "url": "https://poe2db.tw/tw/Sacral_Quiver",
+      "tag": "藥劑",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "弓類傷害",
+      "en": "Bow Damage",
+      "desc": "研究弓傷害路徑與詞綴。",
+      "url": "https://poe2db.tw/tw/Bow_Damage",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "感電",
+      "en": "Shock",
+      "desc": "敵人承傷相關異常；不要將感電與觸電混同。",
+      "url": "https://poe2db.tw/tw/Shock",
+      "tag": "雷電",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "中毒",
+      "en": "Poison",
+      "desc": "持續混沌傷害；配置需分開考慮幅度、持續時間和上限。",
+      "url": "https://poe2db.tw/tw/Poison",
+      "tag": "中毒",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "暴擊",
+      "en": "Critical Hits",
+      "desc": "比較有效暴擊率及暴擊傷害，注意命中。",
+      "url": "https://poe2db.tw/tw/Critical_Hits",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "投射物",
+      "en": "Projectile",
+      "desc": "穿透、連鎖、分裂與額外投射物各自有不同規則。",
+      "url": "https://poe2db.tw/tw/Projectile",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "天賦與機制",
+      "zh": "攻擊速度",
+      "en": "Attack speed",
+      "desc": "影響命中頻率，未必等比例增加所有冷卻或持續傷害。",
+      "url": "https://poe2db.tw/tw/Attack_speed",
+      "tag": "通用",
+      "tier": null,
+      "source": "PoE2DB"
+    },
+    {
+      "group": "流派研究",
+      "zh": "銳眼閃電箭",
+      "en": "Deadeye Lightning Arrow",
+      "desc": "閃電箭矢 + 雷霆之杖｜閃電傷害／攻速／命中；檢查感電、魔力及單體命中。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "雷電",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    },
+    {
+      "group": "流派研究",
+      "zh": "銳眼冰霜弓",
+      "en": "Deadeye Ice Shot",
+      "desc": "冰霜射擊 + 凍結齊射｜冰冷傷害／暴擊；以凍結控場，注意頭目異常門檻。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "冰冷",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    },
+    {
+      "group": "流派研究",
+      "zh": "銳眼箭雨",
+      "en": "Deadeye Rain of Arrows",
+      "desc": "箭雨 + 狙擊者印記｜檢查落箭重疊、暴擊、攻速及狂怒球供給。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "物理",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    },
+    {
+      "group": "流派研究",
+      "zh": "追獵者毒弓",
+      "en": "Pathfinder Poison Bow",
+      "desc": "毒爆箭矢 + 毒素植栽｜優先可中毒的擊中傷害、幅度、疊層及持續時間。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "中毒",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    },
+    {
+      "group": "流派研究",
+      "zh": "追獵者毒氣箭",
+      "en": "Pathfinder Gas Arrow",
+      "desc": "毒氣箭矢｜持續毒與引爆傷害分開估算，檢查引爆是否破壞毒霧循環。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "中毒",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    },
+    {
+      "group": "流派研究",
+      "zh": "追獵者靈藥",
+      "en": "Pathfinder Concoction",
+      "desc": "釀造靈藥｜研究藥劑充能、消耗、攻擊限制和續航。（設計方向，非即時排行或已實測 BD。）",
+      "url": "https://poe.ninja/poe2/builds",
+      "tag": "藥劑",
+      "tier": null,
+      "source": "poe.ninja 玩家資料入口"
+    }
+  ]
+}
