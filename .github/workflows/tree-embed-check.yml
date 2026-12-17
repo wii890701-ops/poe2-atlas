@@ -17,7 +17,7 @@ jobs:
         run: |
           python - <<'PY'
           import urllib.request, urllib.error, re
-          urls = ['https://poe.run/zh-tw/poe2/tree', 'https://cvenzin.github.io/poe2-skilltree/', 'https://doryani-s-institute.github.io/poe2-skilltree-planner/']
+          urls = ['https://poe.run/zh-tw/poe2/tree', 'https://doryani-s-institute.github.io/poe2-skilltree-planner/']
           origin = 'https://wii890701-ops.github.io'
           available = 0
           for url in urls:
@@ -27,7 +27,7 @@ jobs:
                       xfo = r.headers.get('X-Frame-Options', '')
                       csp = r.headers.get('Content-Security-Policy', '')
                       ancestors = re.search(r'(?:^|;)\s*frame-ancestors\s+([^;]+)', csp, re.I)
-                      allowed = not re.search(r'DENY|SAMEORIGIN', xfo, re.I) and (not ancestors or '*' in ancestors.group(1).split() or origin in ancestors.group(1).split())
+                      allowed = r.url.startswith('https://') and not re.search(r'DENY|SAMEORIGIN', xfo, re.I) and (not ancestors or '*' in ancestors.group(1).split() or origin in ancestors.group(1).split())
                       print(f'{url} status={r.status} final={r.url} XFO={xfo!r} frame-ancestors={ancestors.group(1) if ancestors else None} header-compatible={allowed}')
                       if allowed: available += 1
               except Exception as e:
