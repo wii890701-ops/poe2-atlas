@@ -1,0 +1,25 @@
+name: Inspect pinned tree data
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/ice-tree-inspect.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect official Deadeye nodes and bow passives
+        run: |
+          python - <<'PY'
+          import json,urllib.request
+          u='https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/1.0.0/data.json'
+          d=json.load(urllib.request.urlopen(u,timeout=30))
+          a=next(a for c in d['classes'] if c['name']=='Ranger' for a in c['ascendancies'] if a['name']=='Deadeye')
+          for k,n in d['nodes'].items():
+              if n.get('ascendancyId')==a['id']:
+                  print('ASC',k,json.dumps({x:n.get(x) for x in ['name','stats','out','in','isFree','isMultipleChoice','isMultipleChoiceVariant','hideConnection','unlockConstraint','isKeystone','isAscendancyStart','weaponPassivePointsGranted','isProxy']},ensure_ascii=False))
+          for k,n in d['nodes'].items():
+              if n.get('isNotable') and not n.get('ascendancyId') and any(w in n.get('name','').lower() for w in ['fletch','quiver','bow','arrow','ice','frost','cold','evasion','deflect','critical','pierc','mark','mana']):
+                  print('NOTABLE',k,n.get('name'),json.dumps(n.get('stats',[]),ensure_ascii=False))
+          PY
