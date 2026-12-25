@@ -3,8 +3,8 @@
   "sources": {
     "market": {
       "status": "ok",
-      "checkedAt": "2026-12-25T10:31:24+00:00",
-      "lastSuccess": "2026-12-25T10:31:24+00:00",
+      "checkedAt": "2026-12-25T17:45:22+00:00",
+      "lastSuccess": "2026-12-25T17:45:22+00:00",
       "data": {
         "league": "Conquerors of Wraeclast",
         "leagueName": "Conquerors of Wraeclast",
@@ -13,22 +13,22 @@
           {
             "id": "alch",
             "name": "alch",
-            "value": 0.00356
+            "value": 0.00362
           },
           {
             "id": "exalted",
             "name": "Exalted Orb",
-            "value": 0.003202
+            "value": 0.003001
           },
           {
             "id": "ancient-infuser",
             "name": "ancient-infuser",
-            "value": 0.09266
+            "value": 0.08781
           },
           {
             "id": "chaos",
             "name": "Chaos Orb",
-            "value": 0.04106
+            "value": 0.04017
           },
           {
             "id": "divine",
@@ -38,250 +38,250 @@
           {
             "id": "annul",
             "name": "annul",
-            "value": 0.3798
+            "value": 0.3669
           },
           {
             "id": "architects-orb",
             "name": "architects-orb",
-            "value": 0.9609
+            "value": 0.9937
           },
           {
             "id": "artificers",
             "name": "artificers",
-            "value": 0.003412
+            "value": 0.003089
           },
           {
             "id": "artificers-shard",
             "name": "artificers-shard",
-            "value": 0.002161
+            "value": 0.008348
           },
           {
             "id": "aug",
             "name": "aug",
-            "value": 0.0007911
+            "value": 0.0007781
           },
           {
             "id": "bauble",
             "name": "bauble",
-            "value": 0.007924
+            "value": 0.007351
           },
           {
             "id": "chance",
             "name": "chance",
-            "value": 0.04969
+            "value": 0.03841
           },
           {
             "id": "chance-shard",
             "name": "chance-shard",
-            "value": 0.004096
+            "value": 0.00396
           },
           {
             "id": "core-destabiliser",
             "name": "core-destabiliser",
-            "value": 0.6043
+            "value": 0.6171
           },
           {
             "id": "crystallised-corruption",
             "name": "crystallised-corruption",
-            "value": 0.4078
+            "value": 0.4057
           },
           {
             "id": "etcher",
             "name": "etcher",
-            "value": 0.004657
+            "value": 0.00526
           },
           {
             "id": "fracturing-orb",
             "name": "fracturing-orb",
-            "value": 2.67
+            "value": 2.55
           },
           {
             "id": "greater-regal-orb",
             "name": "greater-regal-orb",
-            "value": 0.007232
-          },
-          {
-            "id": "hinekoras-lock",
-            "name": "hinekoras-lock",
-            "value": 422.6
+            "value": 0.006487
           },
           {
             "id": "kopecs-orb-of-sacrifice",
             "name": "kopecs-orb-of-sacrifice",
-            "value": 0.09025
+            "value": 0.06936
           },
           {
             "id": "lesser-jewellers-orb",
             "name": "lesser-jewellers-orb",
-            "value": 0.0002685
+            "value": 0.0001423
           },
           {
             "id": "perfect-chaos-orb",
             "name": "perfect-chaos-orb",
-            "value": 2.32
+            "value": 2.16
           },
           {
             "id": "perfect-exalted-orb",
             "name": "perfect-exalted-orb",
-            "value": 2.15
+            "value": 1.95
           },
           {
             "id": "perfect-jewellers-orb",
             "name": "perfect-jewellers-orb",
-            "value": 0.428
+            "value": 0.4141
           },
           {
             "id": "perfect-regal-orb",
             "name": "perfect-regal-orb",
-            "value": 0.0572
+            "value": 0.06131
           },
           {
             "id": "regal",
             "name": "regal",
-            "value": 0.002875
-          },
-          {
-            "id": "scrap",
-            "name": "scrap",
-            "value": 0.006131
-          },
-          {
-            "id": "vaal-arcanists-infuser",
-            "name": "vaal-arcanists-infuser",
-            "value": 0.002007
-          },
-          {
-            "id": "vaal-armourers-infuser",
-            "name": "vaal-armourers-infuser",
-            "value": 0.07105
-          },
-          {
-            "id": "vaal-blacksmiths-infuser",
-            "name": "vaal-blacksmiths-infuser",
-            "value": 0.7522
-          },
-          {
-            "id": "vaal-cultivation-orb",
-            "name": "vaal-cultivation-orb",
-            "value": 0.7301
-          },
-          {
-            "id": "vaal-siphoner",
-            "name": "vaal-siphoner",
-            "value": 0.0005847
-          },
-          {
-            "id": "cryptic-key",
-            "name": "cryptic-key",
-            "value": 0.2949
-          },
-          {
-            "id": "gcp",
-            "name": "gcp",
-            "value": 0.009029
-          },
-          {
-            "id": "greater-chaos-orb",
-            "name": "greater-chaos-orb",
-            "value": 0.1191
-          },
-          {
-            "id": "greater-exalted-orb",
-            "name": "greater-exalted-orb",
-            "value": 0.0194
-          },
-          {
-            "id": "greater-jewellers-orb",
-            "name": "greater-jewellers-orb",
-            "value": 0.004679
-          },
-          {
-            "id": "greater-orb-of-augmentation",
-            "name": "greater-orb-of-augmentation",
-            "value": 0.001022
-          },
-          {
-            "id": "greater-orb-of-transmutation",
-            "name": "greater-orb-of-transmutation",
-            "value": 0.0008577
-          },
-          {
-            "id": "kamasas-orb-of-sacrifice",
-            "name": "kamasas-orb-of-sacrifice",
-            "value": 0.4877
-          },
-          {
-            "id": "mirror",
-            "name": "mirror",
-            "value": 1972
-          },
-          {
-            "id": "orb-of-extraction",
-            "name": "orb-of-extraction",
-            "value": 1.96
-          },
-          {
-            "id": "perfect-orb-of-augmentation",
-            "name": "perfect-orb-of-augmentation",
-            "value": 0.1815
-          },
-          {
-            "id": "perfect-orb-of-transmutation",
-            "name": "perfect-orb-of-transmutation",
-            "value": 0.0543
+            "value": 0.002884
           },
           {
             "id": "regal-shard",
             "name": "regal-shard",
-            "value": 0.0008005
+            "value": 0.001385
+          },
+          {
+            "id": "scrap",
+            "name": "scrap",
+            "value": 0.006537
+          },
+          {
+            "id": "vaal-arcanists-infuser",
+            "name": "vaal-arcanists-infuser",
+            "value": 0.003714
+          },
+          {
+            "id": "vaal-armourers-infuser",
+            "name": "vaal-armourers-infuser",
+            "value": 0.06688
+          },
+          {
+            "id": "vaal-blacksmiths-infuser",
+            "name": "vaal-blacksmiths-infuser",
+            "value": 0.7253
+          },
+          {
+            "id": "vaal-cultivation-orb",
+            "name": "vaal-cultivation-orb",
+            "value": 0.7413
+          },
+          {
+            "id": "vaal-siphoner",
+            "name": "vaal-siphoner",
+            "value": 0.0004216
+          },
+          {
+            "id": "cryptic-key",
+            "name": "cryptic-key",
+            "value": 0.2972
+          },
+          {
+            "id": "hinekoras-lock",
+            "name": "hinekoras-lock",
+            "value": 403.3
+          },
+          {
+            "id": "gcp",
+            "name": "gcp",
+            "value": 0.008467
+          },
+          {
+            "id": "greater-chaos-orb",
+            "name": "greater-chaos-orb",
+            "value": 0.1167
+          },
+          {
+            "id": "greater-exalted-orb",
+            "name": "greater-exalted-orb",
+            "value": 0.01459
+          },
+          {
+            "id": "greater-jewellers-orb",
+            "name": "greater-jewellers-orb",
+            "value": 0.004631
+          },
+          {
+            "id": "greater-orb-of-augmentation",
+            "name": "greater-orb-of-augmentation",
+            "value": 0.001315
+          },
+          {
+            "id": "greater-orb-of-transmutation",
+            "name": "greater-orb-of-transmutation",
+            "value": 0.001362
+          },
+          {
+            "id": "kamasas-orb-of-sacrifice",
+            "name": "kamasas-orb-of-sacrifice",
+            "value": 0.3521
+          },
+          {
+            "id": "mirror",
+            "name": "mirror",
+            "value": 1950
+          },
+          {
+            "id": "orb-of-extraction",
+            "name": "orb-of-extraction",
+            "value": 2.14
+          },
+          {
+            "id": "perfect-orb-of-augmentation",
+            "name": "perfect-orb-of-augmentation",
+            "value": 0.19
+          },
+          {
+            "id": "perfect-orb-of-transmutation",
+            "name": "perfect-orb-of-transmutation",
+            "value": 0.05405
           },
           {
             "id": "transmutation-shard",
             "name": "transmutation-shard",
-            "value": 0.004483
+            "value": 0.003231
           },
           {
             "id": "transmute",
             "name": "transmute",
-            "value": 0.0008573
+            "value": 0.0008121
           },
           {
             "id": "vaal-catalysing-infuser",
             "name": "vaal-catalysing-infuser",
-            "value": 1.37
+            "value": 1.35
           },
           {
             "id": "vaal",
             "name": "vaal",
-            "value": 0.01476
+            "value": 0.01517
           },
           {
             "id": "whetstone",
             "name": "whetstone",
-            "value": 0.005798
+            "value": 0.005183
           },
           {
             "id": "wisdom",
             "name": "wisdom",
-            "value": 2.809e-05
+            "value": 3.186e-05
           },
           {
             "id": "yaomacs-orb-of-sacrifice",
             "name": "yaomacs-orb-of-sacrifice",
-            "value": 0.01484
+            "value": 0.009565
           },
           {
             "id": "yuguls-orb-of-sacrifice",
             "name": "yuguls-orb-of-sacrifice",
-            "value": 0.01129
+            "value": 0.009102
           }
         ]
       }
     },
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-25T10:31:24+00:00",
-      "lastSuccess": "2026-12-25T10:31:24+00:00",
+      "checkedAt": "2026-12-25T17:45:22+00:00",
+      "lastSuccess": "2026-12-25T17:45:22+00:00",
       "data": {
         "rows": [
           {
@@ -379,20 +379,14 @@
             "title": "Path of Exile 2: The Game Awards 2026 Twitch Drops",
             "date": "2026-12-10T01:30:13+00:00",
             "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112511"
-          },
-          {
-            "id": "1851729137112390",
-            "title": "Path of Exile 2: The Assassin Ascendancy",
-            "date": "2026-12-10T00:42:06+00:00",
-            "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112390"
           }
         ]
       }
     },
     "pob": {
       "status": "ok",
-      "checkedAt": "2026-12-25T10:31:24+00:00",
-      "lastSuccess": "2026-12-25T10:31:24+00:00",
+      "checkedAt": "2026-12-25T17:45:22+00:00",
+      "lastSuccess": "2026-12-25T17:45:23+00:00",
       "data": {
         "tag": "v0.28.0",
         "date": "2026-12-24T08:32:34Z",
@@ -406,64 +400,6 @@
       "Divine Orb"
     ],
     "samples": [
-      {
-        "at": "2026-12-18T13:52:21+00:00",
-        "values": {
-          "alch": 0.006298,
-          "exalted": 0.003835,
-          "ancient-infuser": 0.0718,
-          "chaos": 0.05221,
-          "divine": 1,
-          "annul": 0.2592,
-          "architects-orb": 0.6491,
-          "artificers": 0.004635,
-          "artificers-shard": 0.002281,
-          "aug": 0.001064,
-          "bauble": 0.012,
-          "chance": 0.04643,
-          "chance-shard": 0.00416,
-          "core-destabiliser": 0.3055,
-          "crystallised-corruption": 0.6347,
-          "etcher": 0.004553,
-          "fracturing-orb": 2.17,
-          "greater-regal-orb": 0.01181,
-          "kopecs-orb-of-sacrifice": 0.08149,
-          "lesser-jewellers-orb": 0.0004195,
-          "perfect-chaos-orb": 1.62,
-          "perfect-exalted-orb": 1.66,
-          "perfect-jewellers-orb": 0.8438,
-          "perfect-regal-orb": 0.1335,
-          "regal": 0.00362,
-          "scrap": 0.01001,
-          "vaal-arcanists-infuser": 0.002766,
-          "vaal-armourers-infuser": 0.2357,
-          "vaal-blacksmiths-infuser": 0.6535,
-          "vaal-cultivation-orb": 0.9723,
-          "vaal-siphoner": 0.0007914,
-          "cryptic-key": 0.1172,
-          "hinekoras-lock": 328.1,
-          "gcp": 0.01339,
-          "greater-chaos-orb": 0.1498,
-          "greater-exalted-orb": 0.05447,
-          "greater-jewellers-orb": 0.01267,
-          "greater-orb-of-augmentation": 0.002974,
-          "greater-orb-of-transmutation": 0.005327,
-          "kamasas-orb-of-sacrifice": 0.2393,
-          "mark-of-silas": 264,
-          "mirror": 1221,
-          "orb-of-extraction": 1.21,
-          "perfect-orb-of-augmentation": 0.1924,
-          "perfect-orb-of-transmutation": 0.09795,
-          "transmutation-shard": 0.002557,
-          "transmute": 0.001241,
-          "vaal-catalysing-infuser": 0.8173,
-          "vaal": 0.01596,
-          "whetstone": 0.007257,
-          "wisdom": 4.639e-05,
-          "yaomacs-orb-of-sacrifice": 0.01359,
-          "yuguls-orb-of-sacrifice": 0.05221
-        }
-      },
       {
         "at": "2026-12-18T18:54:30+00:00",
         "values": {
@@ -2145,8 +2081,66 @@
           "yaomacs-orb-of-sacrifice": 0.01484,
           "yuguls-orb-of-sacrifice": 0.01129
         }
+      },
+      {
+        "at": "2026-12-25T17:45:22+00:00",
+        "values": {
+          "alch": 0.00362,
+          "exalted": 0.003001,
+          "ancient-infuser": 0.08781,
+          "chaos": 0.04017,
+          "divine": 1,
+          "annul": 0.3669,
+          "architects-orb": 0.9937,
+          "artificers": 0.003089,
+          "artificers-shard": 0.008348,
+          "aug": 0.0007781,
+          "bauble": 0.007351,
+          "chance": 0.03841,
+          "chance-shard": 0.00396,
+          "core-destabiliser": 0.6171,
+          "crystallised-corruption": 0.4057,
+          "etcher": 0.00526,
+          "fracturing-orb": 2.55,
+          "greater-regal-orb": 0.006487,
+          "kopecs-orb-of-sacrifice": 0.06936,
+          "lesser-jewellers-orb": 0.0001423,
+          "perfect-chaos-orb": 2.16,
+          "perfect-exalted-orb": 1.95,
+          "perfect-jewellers-orb": 0.4141,
+          "perfect-regal-orb": 0.06131,
+          "regal": 0.002884,
+          "regal-shard": 0.001385,
+          "scrap": 0.006537,
+          "vaal-arcanists-infuser": 0.003714,
+          "vaal-armourers-infuser": 0.06688,
+          "vaal-blacksmiths-infuser": 0.7253,
+          "vaal-cultivation-orb": 0.7413,
+          "vaal-siphoner": 0.0004216,
+          "cryptic-key": 0.2972,
+          "hinekoras-lock": 403.3,
+          "gcp": 0.008467,
+          "greater-chaos-orb": 0.1167,
+          "greater-exalted-orb": 0.01459,
+          "greater-jewellers-orb": 0.004631,
+          "greater-orb-of-augmentation": 0.001315,
+          "greater-orb-of-transmutation": 0.001362,
+          "kamasas-orb-of-sacrifice": 0.3521,
+          "mirror": 1950,
+          "orb-of-extraction": 2.14,
+          "perfect-orb-of-augmentation": 0.19,
+          "perfect-orb-of-transmutation": 0.05405,
+          "transmutation-shard": 0.003231,
+          "transmute": 0.0008121,
+          "vaal-catalysing-infuser": 1.35,
+          "vaal": 0.01517,
+          "whetstone": 0.005183,
+          "wisdom": 3.186e-05,
+          "yaomacs-orb-of-sacrifice": 0.009565,
+          "yuguls-orb-of-sacrifice": 0.009102
+        }
       }
     ]
   },
-  "checkedAt": "2026-12-25T10:31:24+00:00"
+  "checkedAt": "2026-12-25T17:45:22+00:00"
 }
